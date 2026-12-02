@@ -285,3 +285,21 @@ mark.todo{background:#fde68a;color:#422d00;border-radius:4px;padding:0 4px;font-
 /* Home hero: copy lines up with the "Personal" tab in the header nav (nav link starts at x=186) */
 @media(min-width:1200px){.hhero--bg .hhero__copy{margin-left:calc(186px - max(0px,(100vw - 1200px)/2) - clamp(16px,4vw,40px));max-width:clamp(330px,33vw,470px)}}
 @media(min-width:1200px) and (max-width:1320px){.hhero--bg h1{font-size:3.3vw!important}.hhero--bg .pts{gap:10px}}
+
+/* ===== Home hero rebuilt from the "Eganow Hero Design" composition (1920x1080 reference) =====
+   white canvas, red Poppins copy (82px headline / 36px lines at 1920), blurred multiply "bokeh" discs on the right */
+.hhero--hub{background:#fff;color:#BF0327;isolation:isolate}
+.hhero--hub::before{display:none}
+.hub__bk{position:absolute;inset:0;overflow:hidden;pointer-events:none;opacity:.85;z-index:0}
+.hub__bk i{position:absolute;left:calc(var(--x) / 1920 * 100%);top:calc(var(--y) / 1080 * 100%);width:calc(227.5 / 1920 * 100vw * var(--s));min-width:calc(110px * var(--s));aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#fff 0,var(--c) 100%);filter:blur(clamp(10px,1.3vw,26px));mix-blend-mode:multiply}
+.hhero--hub .hhero__in{position:relative;z-index:1}
+.hub__h{font:500 clamp(38px,4.27vw,82px)/1.2 'Poppins',var(--eg-font-display);color:#BF0327;margin:0;letter-spacing:0}
+.hub__h span{display:block}
+.hub__sub{font:400 clamp(17px,1.875vw,36px)/1.2 'Poppins',var(--eg-font-body);color:#BF0327;margin:clamp(14px,2.1vw,40px) 0 0;max-width:none}
+.hub__dl{font:400 clamp(15px,1.875vw,36px)/1.2 'Poppins',var(--eg-font-body);color:#000;margin:clamp(18px,3.4vw,66px) 0 clamp(10px,1.3vw,26px)}
+.hhero--hub .hhero__copy{gap:0;max-width:none}
+.hhero--hub .cta{margin-top:0}
+.hhero--hub .hhero__scene{margin-block:0}
+@media(min-width:1200px){.hhero--hub .hhero__copy{margin-left:calc(186px - max(0px,(100vw - 1200px)/2) - clamp(16px,4vw,40px))}}
+@media(min-width:960px){.hhero--hub .hhero__in{align-items:center}.hhero--hub .hhero__vis{align-self:center}}
+@media(max-width:959px){.hub__br{display:none}.hub__bk{top:auto;height:60%;bottom:0}.hub__bk i{top:calc((var(--y) - 100) / 450 * 100%)}}
